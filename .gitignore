@@ -3,3 +3,5 @@
 
 # Ensure Junie working directory is tracked even if dot-dirs are globally ignored
 !.junie/
+
+.fake
